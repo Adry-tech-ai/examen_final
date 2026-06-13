@@ -8,7 +8,7 @@ type Props = {
 function Imagen({imagen}:Props) {
   return (
     <div className='imageconteiner'>
-      <Image src={imagen} alt="Imagen" width={24} height={24} />
+      <Image src={imagen} alt="Imagen" width={67} height={67} />
     </div>
   )
 }

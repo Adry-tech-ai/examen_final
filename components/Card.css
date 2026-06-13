@@ -1,0 +1,27 @@
+.conteiner {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    background-color: #29292E;
+    margin: 8px;
+    padding: 16px 8px;
+    width: 364;
+    height: 83;
+    border-radius: 8px;
+}
+
+.left {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 4px;
+}
+
+.right {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+}
