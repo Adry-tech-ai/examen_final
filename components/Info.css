@@ -1,0 +1,19 @@
+.info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.subtitle {
+    font-family: var(--font-roboto);
+    font-weight: 700;
+    font-size: 18px;
+    color: white;
+}
+
+.description {
+    font-family: var(--font-roboto);
+    font-weight: 400;
+    font-size: 14px;
+    color: #C4C4CC;
+}
